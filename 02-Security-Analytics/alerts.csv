@@ -1,0 +1,11 @@
+AlertID,Date,Category,Severity,Status,Classification
+FIN-001,2026-12-16,Suspicious Authentication,High,Investigating,True Positive
+FIN-002,2026-12-16,Malware,Critical,Open,True Positive
+FIN-003,2026-12-16,Phishing,Medium,Closed,True Positive
+FIN-004,2026-12-16,Network Activity,Low,Closed,False Positive
+FIN-005,2026-12-17,Data Exfiltration,Critical,Investigating,True Positive
+FIN-006,2026-12-17,Phishing,High,Open,True Positive
+FIN-007,2026-12-17,Suspicious Authentication,Medium,Closed,False Positive
+FIN-008,2026-12-18,Network Activity,Low,Closed,False Positive
+FIN-009,2026-12-18,Malware,High,Investigating,True Positive
+FIN-010,2026-12-18,Policy Violation,Medium,Closed,False Positive 
